@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yay! 💖</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="yes-page">
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <h1 class="question" style="font-size: 3rem;">YAYYY!🎉</h1>
+
+        <!-- Image Container -->
+        <div class="img-container">
+            <img src="main/milkmocha.jpg" alt="Us" class="valentine-img"
+                onerror="this.src='https://media.giphy.com/media/T86i6yDyOYz7J6v9d5/giphy.gif'; this.alt='Placeholder GIF (Image not found)'">
+        </div>
+
+        <h2>I knew you'd yes to say! Here's your gift da❤️</h2>
+
+        <button id="showMoreBtn" class="show-more-btn">Show More ↓</button>
+        <audio id="showMoreSound">
+            <source src="audio/showmore.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Details Section -->
+    <div id="detailsSection" class="details-section">
+        <div class="details-content">
+            <h2>I can't wait... ✨</h2>
+            <p>To spend this special day with you.</p>
+            <div class="gift-container">
+                <img src="main/image.png" alt="image of bear holding a heart" class="gift-img">
+            </div>
+            <p>I have so many things planned and so much love to give.</p>
+            <p>Get ready for an amazing time guruji, because I'm curious to see your reaction da!</p>
+            <br>
+        </div>
+    </div>
+
+    <!-- Memories Section -->
+    <div class="memories-section">
+        <h2>Our Beautiful Memories 📸</h2>
+
+        <!-- Memory Card 1: Text Left, Image Right -->
+        <div class="memory-card clickable-card">
+            <div class="memory-text">
+                <h3>The First Date</h3>
+                <p>Remember when we first met da? We were so nervous, curious to know about each other, so many fights
+                    dshumu dshumu and the endless talking... it was magical.</p>
+                <button class="view-photos-btn" onclick="openGallery('date1')">View Photos 💙</button>
+            </div>
+            <div class="memory-img-container">
+                <img src="main/card1.png" alt="Memory 1" class="memory-thumb">
+            </div>
+        </div>
+
+        <!-- Memory Card 2: Image Left, Text Right -->
+        <div class="memory-card reverse clickable-card">
+            <div class="memory-img-container">
+                <img src="main/card2.png" alt="Memory 2" class="memory-thumb">
+            </div>
+            <div class="memory-text">
+                <h3>Our Silly Moments</h3>
+                <p>From making weird funny faces, creepy dancing in the madi, more and more recording in my terrible
+                    voice, our feels, cares, every moment with you is pure joy.</p>
+                <button class="view-photos-btn" onclick="openGallery('funny')">View Photos 💙</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hidden Audio Elements for Cards -->
+    <audio id="card1Audio">
+        <source src="audio/card1.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="card2Audio">
+        <source src="audio/card2.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Final Surprise Section -->
+    <div class="final-section" id="finalSection">
+        <h2>One Last Surprise... 🎁</h2>
+        <div class="final-gif-container">
+            <!-- Placeholder GIF as per plan -->
+            <iframe src="https://assets.pinterest.com/ext/embed.html?id=26317979069263142" height="504" width="345"
+                frameborder="0" scrolling="no" class="final-gif" allow="autoplay 'none'"></iframe>
+        </div>
+        <div class="final-text">
+            <p>You mean the world to me because without you I'm nothing. Here is a little secret special stuff for you.
+            </p>
+            <p>Every moment with you is a treasure da. I want you to be healthy and happy always. 💖</p>
+        </div>
+        <!-- Testimonial Slider -->
+        <div class="testimonial-container">
+            <div class="testimonial-slider" id="testimonialSlider">
+                <!-- Wrapper for slides -->
+                <!-- Wrapper for slides -->
+                <div class="testimonial-wrapper" id="testimonialWrapper">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card card-variant-1">
+                            <p>“when a man is gentle, soft and constantly respect you. That's when your nervous system
+                                starts healing. That's why some women have that special glow when they are being loved
+                                right in a relationship. It's not the love itself, it's the emotional safety.”</p>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card card-variant-2">
+                            <p>“Men needs to be held with emotionally, mentally, physically, and spiritually too. Men
+                                too crave love and they crave the love of a woman. because when she loves, she loves so
+                                deep. Her love is deeper than the sea. Once a man has fallen in true love with her, he
+                                will swim in it forever and ever.”</p>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card card-variant-3">
+                            <p>“The most beautiful love story are written when two have done soul work and embraced
+                                unconditional love - to love and totally accept themselves and also each other for who
+                                they are, and without resistance to open up their vulnerable heart to other so even the
+                                frozen heart can be melted.”</p>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card card-variant-4">
+                            <p>“You're My Favourite darling -<br>
+                                my favourite pair of eyes to look into.<br>
+                                My favourite day to spend an afternoon.<br>
+                                My favourite person to laugh with.<br>
+                                My favourite text to appear on your phone.<br>
+                                And always my favourite smile to see.”</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Navigation Buttons -->
+                <button class="slider-btn prev-btn" id="prevTestimonial">&#10094;</button>
+                <button class="slider-btn next-btn" id="nextTestimonial">&#10095;</button>
+            </div>
+            <!-- Optional dots/controls if needed, but 'auto slide' was requested -->
+        </div>
+
+        <!-- Background Music for this section -->
+        <audio id="finalBgm">
+            <source src="audio/final_bgm.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Photo Gallery Modal -->
+    <div id="galleryModal" class="gallery-modal hidden">
+        <span class="close-btn" onclick="closeGallery()">&times;</span>
+        <div class="modal-content">
+            <button class="nav-btn prev-btn" onclick="changeSlide(-1)">&#10094;</button>
+            <img id="galleryImage" src="" alt="Gallery Image" class="gallery-image">
+            <button class="nav-btn next-btn" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Inline script for yes page specific logic
+        document.getElementById('showMoreBtn').addEventListener('click', () => {
+            const audio = document.getElementById('showMoreSound');
+            if (audio) {
+                audio.play().catch(e => console.log("Show more sound play failed:", e));
+            }
+
+            document.getElementById('detailsSection').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    </script>
+</body>
+
+</html>

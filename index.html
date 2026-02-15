@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="question">Will you be my Valentine? 💖</h1>
+        <!-- <audio id="bgMusic" loop>
+            <source src="audio/final_bgm.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio> -->
+        <audio id="noSound">
+            <source src="audio/No.mp3" type="audio/mpeg">
+        </audio>
+        <audio id="yesSound">
+            <source src="audio/Yes.mp3" type="audio/mpeg">
+        </audio>
+        <div class="gif-container">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3R4c2xiM3Z4eWp5Y3Z4eWp5Y3Z4eWp5Y3Z4eWp5Y3Z4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif"
+                alt="Cute bear asking question" class="cute-gif">
+        </div>
+        <div class="buttons">
+            <button id="yesBtn" class="btn yes-btn">Yes 🥰</button>
+            <button id="noBtn" class="btn no-btn">No 😢</button>
+        </div>
+        <div id="messageContainer" class="message-container hidden">
+            <p id="messageText" class="message-text"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
